@@ -57,4 +57,4 @@ cp Config/Local.example.xcconfig Config/Local.xcconfig
 TEAM_ID = ABCD123456
 BASE_BUNDLE_ID = com.your.organization
 ```
-5. Open `Gyrobots.xcodeproj` in Xcode and execute `Cmd + R` to build.
+4. Open `Gyrobots.xcodeproj` in Xcode and execute `Cmd + R` to build.
